@@ -1,1 +1,12 @@
-Welcome to the rakkar-ki-prakriti wiki!
+people
+
+ashutosh
+piyush
+shubham
+sucheta
+priya
+gungun
+nitin
+samridhi
+murfi
+sheela

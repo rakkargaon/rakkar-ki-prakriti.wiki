@@ -19,8 +19,8 @@
 ### march 22, 2016
 * today whether is very good. 
 * we come that place only.
-* today we do painting,colourling the leaves and paste that leaves on the card board sheet and 
-* today
+* today we do painting,colourling the leaves and paste that leaves on the card board sheet.
+
 
 ### April fool day
 * hii iam swarit i leave in a hill station

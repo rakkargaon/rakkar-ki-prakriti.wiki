@@ -21,3 +21,11 @@ today whether is very good.
 we come that place only.
 today we do painting,colourling the leaves and paste that leaves on the card board sheet and 
 today
+
+hii iam leave in a hill station
+sucheta didi speak a story for aarish
+ashutosh and prasnjeet bhai playing a chess  
+pransjeet bhai daily Practice in tiachi marchlarts
+yestaday my father comes in dueaty and buy a new smart phone
+
+this mobile very funtions 1 flash light in a camara

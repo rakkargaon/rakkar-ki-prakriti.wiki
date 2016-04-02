@@ -28,4 +28,13 @@
 * ashutosh and prasnjeet bhai playing a chess  
 * pransjeet bhai daily Practice in tiachi marchlarts
 * yestaday my father comes in dueaty and buy a new smart phone
-* this mobile very funtions 1 flash light in a camara
+* this mobile very funtions 1 flash light in  camara
+
+### 2 april 4month 2016
+hallo my name is swarit kapoor
+the vary large quantity of children come in didi ghar
+today my father and my big brow go in naddi in sahaj yogo ashram
+iam play in morning and bramh das come and not said playing in a ground
+yugnish ,pryangal , siddu ,pyush and nittin come indidi ghar
+29 date exhibition of toys
+yugnish make a paper gun and a c.d. toy* 

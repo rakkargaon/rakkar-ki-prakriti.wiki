@@ -1,5 +1,5 @@
 **people**
-
+* roneet
 * ashutosh
 * piyush
 * shubham
@@ -11,14 +11,14 @@
 * murfi
 * sheela
 * anil
-*ayush
-*kritika
-*udit
-*anish
-*manish
-*saksham
-*sahil
-
+* ayush
+* kritika
+* udit
+* anish
+* manish
+* saksham
+* sahil
+* sohan
 
 **plan**
 

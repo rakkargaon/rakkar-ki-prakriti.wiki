@@ -38,3 +38,8 @@ iam play in morning and bramh das come and not said playing in a ground
 yugnish ,pryangal , siddu ,pyush and nittin come indidi ghar
 29 date exhibition of toys
 yugnish make a paper gun and a c.d. toy* 
+
+18/12/16
+ajj to maja ka din ha
+ajj subha priya didi 12 baja utha
+piyush or ma sabsa phala aya
